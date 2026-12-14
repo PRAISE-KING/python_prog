@@ -88,16 +88,6 @@ calculate_average(2,45,17,100)
 
 
 
-# Exercise 4 — Real-world application (Challenge)
-
-# Build a simple banking program using functions.
-
-# It should have:
-# - check_balance()
-# - deposit_money()
-# - withdraw_money()
-# - display_account()
-# The program should prevent withdrawals greater than the available balance.
 
 
 

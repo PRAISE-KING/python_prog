@@ -1,0 +1,40 @@
+# Exercise 4 — Real-world application (Challenge)
+
+# Build a simple banking program using functions.
+
+# It should have:
+# - check_balance()
+# - deposit_money()
+# - withdraw_money()
+# - display_account()
+# The program should prevent withdrawals greater than the available balance.
+
+import random
+
+def create_bank_account():
+    account_id = int(input('Your id number please : '))
+    account_name = input('Your name please : ')
+    account_email = input('Your email please : ')
+    account_password = input('Your password please : ')
+
+    print('\nPlease wait as we process your details...\n')
+
+    return account_id, account_name, account_email, account_password
+
+def assign_account_number():
+
+    account_id, account_name, account_email, account_password = create_bank_account()
+
+    if account_id and account_name and account_email and account_password:
+        account_number = random.randint(1000000000, 99999999999)
+        print(f'''
+        Your account number is : {account_number} 
+        Use it to access your bank account services 
+        Thank you {account_name} for banking with us\n\n''')
+    else:
+        print('missing details')
+
+    return account_number
+
+assign_account_number()
+
