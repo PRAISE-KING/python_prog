@@ -23,8 +23,10 @@ def create_bank_account():
 
 def assign_account_number():
 
+        # using tuple unpacking method to unpack account details from create_bank_account function to this function
     account_id, account_name, account_email, account_password = create_bank_account()
 
+        # we check the availability of the account details with the truthiness method
     if account_id and account_name and account_email and account_password:
         account_number = random.randint(1000000000, 99999999999)
         print(f'''
@@ -37,4 +39,7 @@ def assign_account_number():
     return account_number
 
 assign_account_number()
+
+def display_account():
+    
 

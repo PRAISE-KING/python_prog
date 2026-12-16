@@ -77,12 +77,12 @@ def calculate_average(*args):
 
 calculate_average(2,45,17,100)
 
-#             ****** points to take home ******
-#
-# def test(*args)	- Collect arguments into a tuple
-# len(args)	- Count items in the tuple
-# sum(args)	- Add items in the tuple
-# print(*args)	- Unpack tuple items when printing
+    #             ****** points to take home ******
+    #
+    # def test(*args)	- Collect arguments into a tuple
+    # len(args)	- Count items in the tuple
+    # sum(args)	- Add items in the tuple
+    # print(*args)	- Unpack tuple items when printing
 
 
 
