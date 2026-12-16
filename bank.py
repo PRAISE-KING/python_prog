@@ -11,6 +11,8 @@
 
 import random
 
+users = {}
+
 def create_bank_account():
     account_id = int(input('Your id number please : '))
     account_name = input('Your name please : ')
@@ -29,6 +31,18 @@ def assign_account_number():
         # we check the availability of the account details with the truthiness method
     if account_id and account_name and account_email and account_password:
         account_number = random.randint(1000000000, 99999999999)
+
+            # Store the user's account details in the users dictionary.
+            # account_number is the KEY used to identify the user.
+            # The value is another dictionary containing the user's information.
+        users[account_number] = {
+            'id' : account_id,
+            'name' : account_name,
+            'email' : account_email,
+            'password' : account_password
+        }
+
+
         print(f'''
         Your account number is : {account_number} 
         Use it to access your bank account services 
@@ -41,5 +55,7 @@ def assign_account_number():
 assign_account_number()
 
 def display_account():
-    
+    account_balance = 0
+
+
 
